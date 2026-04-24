@@ -4,9 +4,9 @@ import { FiX, FiChevronLeft, FiChevronRight } from "react-icons/fi";
 const galleryImages = [
   { src: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80", category: "Hotel", caption: "Grand Reception" },
   { src: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80", category: "Rooms", caption: "Presidential Suite" },
-  { src: "https://images.unsplash.com/photo-1544161515-4c7edcad34c4?w=800&q=80", category: "Dining", caption: "Brava Restaurant" },
+  { src: "https://www.mozaic-bali.com/wp-content/uploads/2024/07/CRZ02892-1-scaled.jpg", category: "Dining", caption: "Brava Restaurant" },
   { src: "https://images.unsplash.com/photo-1572331165267-854da2b10ccc?w=800&q=80", category: "Facilities", caption: "Poolside" },
-  { src: "https://images.unsplash.com/photo-1540555700478-4be289fbec3c?w=800&q=80", category: "Spa", caption: "Oriki Spa" },
+  { src: "https://fluidspa.com/wp-content/uploads/2022/07/relaxation-massage-or-spa-packages.jpg", category: "Spa", caption: "Oriki Spa" },
   { src: "https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800&q=80", category: "Dining", caption: "Orbit Bar" },
   { src: "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800&q=80", category: "Hotel", caption: "Elegant Hallways" },
   { src: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80", category: "Rooms", caption: "Executive Terrace" },
